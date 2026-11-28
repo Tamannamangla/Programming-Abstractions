@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0015-3sum) |
+| [0037-sudoku-solver](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0051-n-queens) |
@@ -43,6 +44,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0051-n-queens) |
 ## Stack
@@ -111,6 +113,7 @@
 | [0001-two-sum](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0138-copy-list-with-random-pointer) |
@@ -276,6 +279,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0073-set-matrix-zeroes) |
@@ -397,5 +401,10 @@
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0051-n-queens) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
