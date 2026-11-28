@@ -71,6 +71,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0048-rotate-image) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0202-happy-number](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0202-happy-number) |
 | [0509-fibonacci-number](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0973-k-closest-points-to-origin) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -109,6 +110,7 @@
 | [0073-set-matrix-zeroes](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0138-copy-list-with-random-pointer) |
+| [0202-happy-number](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0347-top-k-frequent-elements) |
@@ -318,6 +320,7 @@
 | [0015-3sum](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0125-valid-palindrome](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0125-valid-palindrome) |
+| [0202-happy-number](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0202-happy-number) |
 | [0295-find-median-from-data-stream](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0349-intersection-of-two-arrays) |
 ## Prefix Sum
@@ -377,4 +380,8 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
