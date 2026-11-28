@@ -9,6 +9,7 @@
 | [0015-3sum](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0015-3sum) |
 | [0046-permutations](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0056-merge-intervals) |
@@ -43,6 +44,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0046-permutations](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0051-n-queens) |
 ## Stack
 |  |
 | ------- |
@@ -392,4 +394,8 @@
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0705-design-hashset) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
