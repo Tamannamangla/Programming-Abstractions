@@ -32,6 +32,7 @@
 | [0621-task-scheduler](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0621-task-scheduler) |
 | [0622-design-circular-queue](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0622-design-circular-queue) |
 | [0695-max-area-of-island](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0695-max-area-of-island) |
+| [0705-design-hashset](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0705-design-hashset) |
 | [0739-daily-temperatures](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0739-daily-temperatures) |
 | [0811-subdomain-visit-count](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0811-subdomain-visit-count) |
 | [0973-k-closest-points-to-origin](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0973-k-closest-points-to-origin) |
@@ -66,6 +67,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0295-find-median-from-data-stream) |
 | [0622-design-circular-queue](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0622-design-circular-queue) |
+| [0705-design-hashset](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0705-design-hashset) |
 ## Math
 |  |
 | ------- |
@@ -121,6 +123,7 @@
 | [0454-4sum-ii](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0454-4sum-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0621-task-scheduler) |
+| [0705-design-hashset](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0705-design-hashset) |
 | [0811-subdomain-visit-count](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0811-subdomain-visit-count) |
 ## Divide and Conquer
 |  |
@@ -184,6 +187,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0138-copy-list-with-random-pointer) |
 | [0206-reverse-linked-list](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0206-reverse-linked-list) |
 | [0622-design-circular-queue](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0622-design-circular-queue) |
+| [0705-design-hashset](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0705-design-hashset) |
 ## Queue
 |  |
 | ------- |
@@ -384,4 +388,8 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0202-happy-number) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Tamannamangla/Programming-Abstractions/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
