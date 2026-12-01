@@ -1,8 +1,23 @@
-// Problem: 141. Linked List Cycle
-// LeetCode Link: https://leetcode.com/problems/linked-list-cycle/
-// Difficulty: Easy
-// Topic: Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm
+public class Solution {
+    public boolean hasCycle(ListNode head) {
 
-class Solution {
-    // Solution synced from LeetCode via Sync Center
+        if (head == null || head.next == null) {
+            return false;
+        }
+
+        ListNode slow = head;
+        ListNode fast = head;
+
+        while (fast != null && fast.next != null) {
+
+            slow = slow.next;     
+            fast = fast.next.next;
+
+            if (slow == fast) {
+                return true;
+            }
+        }
+
+        return false;
+    }
 }
