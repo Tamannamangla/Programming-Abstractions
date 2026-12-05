@@ -1,32 +1,67 @@
-<h2><a href="https://leetcode.com/problems/valid-palindrome-ii">680. Valid Palindrome II</a></h2><h3>Easy</h3><hr><p>Given a string <code>s</code>, return <code>true</code> <em>if the </em><code>s</code><em> can be palindrome after deleting <strong>at most one</strong> character from it</em>.</p>
+# 680. valid palindrome ii
 
-<p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
+**Platform:** `LeetCode`  
+**Difficulty / Rating:** `easy`  
+**Topics:** `two pointers`  
+**Problem URL:** [Open on LeetCode](https://leetcode.com/problems/valid-palindrome-ii/)
 
-<pre>
-<strong>Input:</strong> s = &quot;aba&quot;
-<strong>Output:</strong> true
-</pre>
+## Problem Statement
 
-<p><strong class="example">Example 2:</strong></p>
+Given a string s, return true if the s can be palindrome after deleting at most one character from it.
 
-<pre>
-<strong>Input:</strong> s = &quot;abca&quot;
-<strong>Output:</strong> true
-<strong>Explanation:</strong> You could delete the character &#39;c&#39;.
-</pre>
 
-<p><strong class="example">Example 3:</strong></p>
 
-<pre>
-<strong>Input:</strong> s = &quot;abc&quot;
-<strong>Output:</strong> false
-</pre>
+&nbsp;
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
 
-<ul>
-	<li><code>1 &lt;= s.length &lt;= 10<sup>5</sup></code></li>
-	<li><code>s</code> consists of lowercase English letters.</li>
-</ul>
+Example 1:
+
+
+
+
+Input: s = &quot;aba&quot;
+Output: true
+
+
+
+
+Example 2:
+
+
+
+
+Input: s = &quot;abca&quot;
+Output: true
+Explanation: You could delete the character &#39;c&#39;.
+
+
+
+
+Example 3:
+
+
+
+
+Input: s = &quot;abc&quot;
+Output: false
+
+
+
+
+&nbsp;
+
+
+Constraints:
+
+
+
+
+	
+1 &lt;= s.length &lt;= 105
+
+	
+s consists of lowercase English letters.
+
+## Solution
+
+Refer to `0680-valid-palindrome-ii.java` in this directory.
