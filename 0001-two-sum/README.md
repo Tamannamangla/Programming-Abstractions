@@ -3,6 +3,8 @@
 **Platform:** `LeetCode`  
 **Difficulty / Rating:** `Easy`  
 **Topics:** `Arrays`  
+**Runtime:** `2 ms`  
+**Memory:** `46.8 MB`  
 **Problem URL:** [Open on LeetCode](https://leetcode.com/problems/two-sum/)
 
 ## Problem Statement
